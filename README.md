@@ -8,6 +8,17 @@ turns into a finished chart with a takeaway title, one highlight colour, labels 
 
 It follows the explanatory method popularised by Cole Nussbaumer Knaflic's *Storytelling with Data*: understand the context, choose the right display, cut clutter, focus attention, think like a designer and tell a story. All text and example data here are original. The book is credited as the inspiration only.
 
+## Before and after
+
+Same data. Left: default chart settings. Right: one prompt with this plugin.
+
+| Before | After |
+|---|---|
+| <img src="plugins/data-story-viz/skills/story-viz/examples/gallery/before_regional.png" width="420"><br>Eight tangled lines and a legend | <img src="plugins/data-story-viz/skills/story-viz/examples/gallery/03_line_highlight.png" width="420"><br>One region highlighted, a +172% arrow, labels on the lines |
+| <img src="plugins/data-story-viz/skills/story-viz/examples/gallery/before_cancel.png" width="420"><br>A seven-slice pie | <img src="plugins/data-story-viz/skills/story-viz/examples/gallery/05_hbar_highlight.png" width="420"><br>Sorted bars, the top two highlighted, a note with the takeaway |
+| <img src="plugins/data-story-viz/skills/story-viz/examples/gallery/before_signups.png" width="420"><br>Rainbow bars and a red target line | <img src="plugins/data-story-viz/skills/story-viz/examples/gallery/06_bar_target.png" width="420"><br>Grey context, December highlighted, a +39% bracket |
+| <img src="plugins/data-story-viz/skills/story-viz/examples/gallery/before_member_gap.png" width="420"><br>Two lines: work out the gap yourself | <img src="plugins/data-story-viz/skills/story-viz/examples/gallery/17_gap_narrowing.png" width="420"><br>The gap drawn and labelled: $31, then $5 |
+
 ## Install
 
 ```bash

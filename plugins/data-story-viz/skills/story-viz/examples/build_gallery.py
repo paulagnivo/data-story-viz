@@ -39,7 +39,7 @@ def before_after():
 
 def main():
     made = []
-    made += before_after()
+    subprocess.run([sys.executable, str(HERE / "make_before_images.py")], check=True)
     for spec_path in sorted((HERE / "specs").glob("*.json")):
         spec = json.loads(spec_path.read_text())
         made += sv.render(spec, spec_path.parent, quiet=True)
