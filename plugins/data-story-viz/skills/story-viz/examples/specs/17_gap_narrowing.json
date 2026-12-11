@@ -1,0 +1,38 @@
+{
+  "chart": "line",
+  "data": "../data/member_spend.csv",
+  "x": "quarter",
+  "y": [
+    "Members",
+    "Non-members"
+  ],
+  "highlight": [
+    "Members",
+    "Non-members"
+  ],
+  "fmt": "money",
+  "decimals": 0,
+  "y_min": 180,
+  "zero_baseline": false,
+  "title": "[[Members]] used to outspend [[Non-members]] by $31 a quarter. The gap is now $5",
+  "subtitle": "Average spend per customer per quarter, USD",
+  "gaps": [
+    {
+      "between": [
+        "Members",
+        "Non-members"
+      ],
+      "at": [
+        "first",
+        "last"
+      ],
+      "label": "{abs_plain} gap"
+    }
+  ],
+  "shade_between": [
+    "Members",
+    "Non-members"
+  ],
+  "source": "Loyalty program data (illustrative)",
+  "out": "../gallery/17_gap_narrowing"
+}

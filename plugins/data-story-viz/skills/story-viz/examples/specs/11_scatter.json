@@ -1,0 +1,20 @@
+{
+  "chart": "scatter",
+  "data": "../data/stores.csv",
+  "x": "weekly_visitors",
+  "y": "conversion",
+  "label": "store",
+  "fmt": "pct",
+  "x_fmt": "number",
+  "highlight": [
+    "Store S",
+    "Store L",
+    "Store D"
+  ],
+  "x_label": "Weekly visitors",
+  "y_label": "Visitors who buy",
+  "title": "[[Three stores]] convert at half the average, regardless of footfall",
+  "subtitle": "Each dot is one store, last 12 weeks",
+  "source": "Store traffic counters and POS (illustrative)",
+  "out": "../gallery/11_scatter"
+}

@@ -1,0 +1,22 @@
+{
+  "chart": "line",
+  "data": "../data/regional_revenue.csv",
+  "x": "month",
+  "y": "revenue",
+  "series": "region",
+  "highlight": [
+    "Central"
+  ],
+  "fmt": "money",
+  "title": "[[Central]] is now our biggest region: revenue up 172% in two years while the rest grew 0-24%",
+  "subtitle": "Monthly revenue by region",
+  "source": "Finance ledger (illustrative)",
+  "out": "../gallery/03_line_highlight",
+  "changes": [
+    {
+      "series": "Central",
+      "from": "first",
+      "to": "last"
+    }
+  ]
+}

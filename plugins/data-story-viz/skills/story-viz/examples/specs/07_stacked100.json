@@ -1,0 +1,19 @@
+{
+  "chart": "stacked100",
+  "data": "../data/confidence_survey.csv",
+  "x": "survey",
+  "y": "responses",
+  "series": "answer",
+  "highlight": [
+    "Very confident",
+    "Confident"
+  ],
+  "title": "After the program, [[68% feel confident]], up from 30%",
+  "subtitle": "How confident do you feel using data in your role? Share of respondents",
+  "source": "Pre/post training survey, n = 214 (illustrative)",
+  "size": [
+    10,
+    4.2
+  ],
+  "out": "../gallery/07_stacked100"
+}

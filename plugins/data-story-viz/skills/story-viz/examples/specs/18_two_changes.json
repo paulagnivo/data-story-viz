@@ -1,0 +1,26 @@
+{
+  "chart": "line",
+  "data": "../data/product_sales.csv",
+  "x": "Month",
+  "y": "Sales (USD)",
+  "series": "Product Line",
+  "highlight": [
+    "Smart Home",
+    "Phones"
+  ],
+  "fmt": "money",
+  "title": "[[Smart Home]] sales grew 335% in 18 months and overtook [[Phones]], which fell 22%",
+  "subtitle": "Monthly sales by product line, Jul 2025 - Dec 2026",
+  "changes": [
+    {
+      "series": "Smart Home",
+      "show": "pct"
+    },
+    {
+      "series": "Phones",
+      "show": "pct"
+    }
+  ],
+  "source": "Sales ledger (illustrative)",
+  "out": "../gallery/18_two_changes"
+}

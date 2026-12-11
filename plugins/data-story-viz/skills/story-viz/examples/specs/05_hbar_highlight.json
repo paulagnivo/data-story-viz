@@ -1,0 +1,13 @@
+{
+  "chart": "hbar",
+  "data": "../data/cancel_reasons.csv",
+  "x": "reason",
+  "y": "share",
+  "fmt": "pct",
+  "highlight": "top:2",
+  "title": "Price and missing features drive more than half of all cancellations",
+  "subtitle": "Main reason given for cancelling, share of exit surveys",
+  "note": "[[Too expensive]] and [[Missing features]] together explain 56% of churn.\n\nBoth are fixable by product, not support: a lighter plan and the top-3 requested features.",
+  "source": "Exit survey, n = 1,240 (illustrative)",
+  "out": "../gallery/05_hbar_highlight"
+}

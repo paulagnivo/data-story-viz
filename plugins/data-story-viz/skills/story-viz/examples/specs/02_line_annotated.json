@@ -1,0 +1,29 @@
+{
+  "chart": "line",
+  "data": "../data/app_rating.csv",
+  "x": "week",
+  "y": "rating",
+  "fmt": "raw",
+  "title": "App rating fell 1.1 points to [[3.5]] after the March redesign; the fixes have since lifted it to 4.3",
+  "subtitle": "Average store rating, weekly, 2026",
+  "y_min": 3,
+  "y_max": 5,
+  "band": {
+    "from": "2026-03-23",
+    "to": "2026-05-11",
+    "label": "Redesign live"
+  },
+  "annotations": [],
+  "source": "App store reviews (illustrative)",
+  "out": "../gallery/02_line_annotated",
+  "changes": [
+    {
+      "series": "rating",
+      "from": "2026-03-16",
+      "to": "2026-05-11",
+      "show": "abs",
+      "side": "right"
+    }
+  ],
+  "decimals": 1
+}

@@ -1,0 +1,12 @@
+{
+  "chart": "waterfall",
+  "data": "../data/headcount.csv",
+  "x": "step",
+  "y": "people",
+  "fmt": "int",
+  "end_label": "End of year",
+  "title": "Headcount grew by 17 to 429: hiring covered resignations, with little to spare",
+  "subtitle": "Headcount movement, 2026",
+  "source": "HR system (illustrative)",
+  "out": "../gallery/10_waterfall"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "data-story-viz",
+  "owner": { "name": "data-story-viz" },
+  "description": "Story-first data visualisation for Claude: one prompt to a clear, presentation-ready chart or deck.",
+  "plugins": [
+    {
+      "name": "data-story-viz",
+      "source": "./plugins/data-story-viz",
+      "description": "Turns data into charts and short decks that make one point clearly: action titles, grey plus one accent, direct labels, no clutter. Includes a chart engine, deck builder, 16 examples and slash commands.",
+      "version": "1.1.0"
+    }
+  ]
+}

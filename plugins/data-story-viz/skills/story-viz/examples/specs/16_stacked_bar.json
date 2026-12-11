@@ -1,0 +1,21 @@
+{
+  "chart": "stacked_bar",
+  "data": "../data/revenue_mix.csv",
+  "x": "year",
+  "y": "revenue",
+  "series": "product_line",
+  "fmt": "money",
+  "highlight": [
+    "Services",
+    "Add-ons"
+  ],
+  "segment_order": [
+    "Core plans",
+    "Add-ons",
+    "Services"
+  ],
+  "title": "All growth since 2023 came from [[Add-ons]] and [[Services]]; core plans are flat",
+  "subtitle": "Annual revenue by product line",
+  "source": "Finance (illustrative)",
+  "out": "../gallery/16_stacked_bar"
+}

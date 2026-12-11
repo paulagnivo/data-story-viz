@@ -1,0 +1,7 @@
+{
+  "name": "data-story-viz",
+  "version": "1.1.0",
+  "description": "Story-first data visualisation: one prompt to a clear chart or deck. Action titles, grey + one accent colour, direct labels, no chart junk, plus a JSON chart engine (14 chart types), a deck builder (HTML + PPTX), a design linter and 16 worked examples. Built on the explanatory method popularised by Storytelling with Data.",
+  "author": { "name": "data-story-viz" },
+  "keywords": ["data visualization", "charts", "storytelling", "presentations", "matplotlib", "pptx"]
+}

@@ -1,0 +1,24 @@
+{
+  "chart": "heatmap",
+  "data": "../data/conversion_by_channel.csv",
+  "x": "channel",
+  "y": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "fmt": "pct100",
+  "decimals": 1,
+  "highlight": [
+    "Email"
+  ],
+  "title": "Referral converts best all year; [[Email]] fell from 4.2% to 2.4%",
+  "subtitle": "Conversion rate by acquisition channel, 2026",
+  "source": "Web analytics (illustrative)",
+  "size": [
+    9,
+    5
+  ],
+  "out": "../gallery/12_heatmap"
+}

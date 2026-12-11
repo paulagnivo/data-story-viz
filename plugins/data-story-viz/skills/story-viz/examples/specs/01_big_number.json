@@ -1,0 +1,8 @@
+{
+  "chart": "big_number",
+  "value": "3 in 4",
+  "text": "customers who cancelled in 2026 [[never opened the mobile app]]",
+  "context": "Getting new customers into the app in week one is the cheapest retention lever we have.",
+  "source": "Customer exit data, Jan-Dec 2026 (illustrative)",
+  "out": "../gallery/01_big_number"
+}

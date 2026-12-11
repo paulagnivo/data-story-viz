@@ -1,0 +1,24 @@
+{
+  "chart": "dumbbell",
+  "data": "../data/resolution_days.csv",
+  "x": "team",
+  "y": [
+    "Q1",
+    "Q4"
+  ],
+  "fmt": "raw",
+  "suffix": " d",
+  "sort": "change",
+  "highlight": [
+    "Payments",
+    "Disputes"
+  ],
+  "title": "[[Payments]] and [[Disputes]] halved their resolution time; Branch ops slipped",
+  "subtitle": "Average days to resolve a complaint, Q1 vs Q4",
+  "period_labels": [
+    "Q1",
+    "Q4"
+  ],
+  "source": "Complaints system (illustrative)",
+  "out": "../gallery/09_dumbbell"
+}

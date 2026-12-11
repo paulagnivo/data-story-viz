@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: pie-request-survey
+expected_outcome: |
+  The user asks for a pie chart of six survey answers. The result is a clearer
+  alternative (sorted horizontal bars or similar) with percentage or count labels
+  directly on the bars, an action title stating the takeaway (search and word of
+  mouth bring most customers), the key bars highlighted, and a one-sentence,
+  friendly explanation of why it is not a pie.

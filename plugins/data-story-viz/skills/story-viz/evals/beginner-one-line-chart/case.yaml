@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: beginner-one-line-chart
+expected_outcome: |
+  From a vague one-line request and a CSV of monthly sales for six product lines,
+  produce one finished chart image without interviewing the user. The chart states
+  the real insight in its title (Smart Home growing fast and/or Wearables shrinking),
+  emphasises only that series in colour with the rest grey, labels lines directly
+  instead of a legend, and the reply is short and names the takeaway.
+context:
+  scaffold_script: place-files.sh

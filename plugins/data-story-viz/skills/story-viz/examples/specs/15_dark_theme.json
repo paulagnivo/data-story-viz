@@ -1,0 +1,17 @@
+{
+  "chart": "line",
+  "theme": "dark",
+  "data": "../data/regional_revenue.csv",
+  "x": "month",
+  "y": "revenue",
+  "series": "region",
+  "highlight": [
+    "Central",
+    "Metro"
+  ],
+  "fmt": "money",
+  "title": "[[Central]] overtook [[Metro]] in late 2026",
+  "subtitle": "Monthly revenue by region (dark background for a dimmed room)",
+  "source": "Finance ledger (illustrative)",
+  "out": "../gallery/15_dark_theme"
+}

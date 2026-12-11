@@ -1,0 +1,23 @@
+{
+  "chart": "slope",
+  "data": "../data/engagement.csv",
+  "x": "item",
+  "y": [
+    "2025",
+    "2026"
+  ],
+  "fmt": "pct",
+  "highlight": "decrease",
+  "title": "Two scores [[fell]] this year: career growth and workload",
+  "subtitle": "Share of employees answering favourably",
+  "period_labels": [
+    "2025",
+    "2026"
+  ],
+  "source": "Annual engagement survey (illustrative)",
+  "size": [
+    9,
+    6
+  ],
+  "out": "../gallery/08_slope"
+}

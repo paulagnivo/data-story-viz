@@ -1,0 +1,44 @@
+{
+  "title": "Where our growth is coming from",
+  "subtitle": "Regional revenue review, 2025-2026 (illustrative data)",
+  "author": "Commercial Finance",
+  "big_idea": "Central now drives our growth, so we should move two account managers from West to Central before Q2 planning locks.",
+  "slides": [
+    {
+      "spec": {
+        "chart": "line",
+        "data": "data/regional_revenue.csv",
+        "x": "month",
+        "y": "revenue",
+        "series": "region",
+        "fmt": "money",
+        "subtitle": "Monthly revenue by region",
+        "source": "Finance ledger (illustrative)",
+        "title": "Most regions grew slowly, and [[West]] actually shrank",
+        "highlight": [
+          "West"
+        ]
+      }
+    },
+    {
+      "spec": "specs/03_line_highlight.json",
+      "bullets": [
+        "[[Central]] grew 172% in two years.",
+        "Every other region grew 24% or less.",
+        "Central passed Metro in November."
+      ]
+    },
+    {
+      "spec": "specs/16_stacked_bar.json"
+    },
+    {
+      "headline": "If we change nothing, Central stays under-staffed and West over-staffed",
+      "bullets": [
+        "Central stays under-staffed: 1 account manager per $1.5M of revenue vs $0.6M elsewhere.",
+        "West keeps two managers for a shrinking book."
+      ]
+    }
+  ],
+  "ask": "Approve moving two account managers from West to Central by 31 January.",
+  "out": "gallery/story_regional"
+}

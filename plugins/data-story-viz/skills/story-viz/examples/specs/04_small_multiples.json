@@ -1,0 +1,18 @@
+{
+  "chart": "small_multiples",
+  "data": "../data/regional_revenue.csv",
+  "x": "month",
+  "y": "revenue",
+  "series": "region",
+  "highlight": [
+    "Central",
+    "West"
+  ],
+  "fmt": "money",
+  "cols": 4,
+  "title": "Only [[Central]] is breaking away; [[West]] is the one region shrinking",
+  "subtitle": "Monthly revenue by region, Jan 2025 - Dec 2026 (each panel shows all regions in grey)",
+  "source": "Finance ledger (illustrative)",
+  "size": "wide",
+  "out": "../gallery/04_small_multiples"
+}

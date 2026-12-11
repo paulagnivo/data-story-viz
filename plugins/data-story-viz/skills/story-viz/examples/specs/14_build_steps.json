@@ -1,0 +1,30 @@
+{
+  "chart": "line",
+  "data": "../data/regional_revenue.csv",
+  "x": "month",
+  "y": "revenue",
+  "series": "region",
+  "fmt": "money",
+  "subtitle": "Monthly revenue by region",
+  "source": "Finance ledger (illustrative)",
+  "steps": [
+    {
+      "title": "Eight regions, two years of revenue",
+      "all_grey": true,
+      "highlight": []
+    },
+    {
+      "title": "Most regions grew slowly, and [[West]] actually shrank",
+      "highlight": [
+        "West"
+      ]
+    },
+    {
+      "title": "[[Central]] broke away: up 172% and now our biggest region",
+      "highlight": [
+        "Central"
+      ]
+    }
+  ],
+  "out": "../gallery/14_build_steps"
+}

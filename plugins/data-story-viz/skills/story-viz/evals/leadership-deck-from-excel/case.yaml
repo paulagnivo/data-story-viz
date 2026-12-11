@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: leadership-deck-from-excel
+expected_outcome: |
+  A short PowerPoint deck (about 3-6 slides) that tells a story from the loyalty
+  data: membership grew but the spend gap between members and non-members has
+  nearly closed while program cost and member churn rose. Slide titles are
+  takeaway sentences that read as a storyline, charts are decluttered with one
+  accent colour, and the deck ends with a specific recommendation or decision ask.
+context:
+  scaffold_script: place-files.sh

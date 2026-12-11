@@ -1,0 +1,17 @@
+{
+  "chart": "line",
+  "data": "../data/deposits.csv",
+  "x": "quarter",
+  "y": "deposits_bn",
+  "fmt": "raw",
+  "prefix": "$",
+  "suffix": "B",
+  "decimals": 1,
+  "forecast_from": "Q4 26",
+  "label_points": true,
+  "y_axis": false,
+  "title": "Deposits are on track to pass [[$6B]] by Q1 2027",
+  "subtitle": "Customer deposits, actual and forecast (dashed)",
+  "source": "Treasury (illustrative)",
+  "out": "../gallery/13_line_forecast"
+}
